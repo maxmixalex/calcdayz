@@ -6,6 +6,8 @@ Mini DAYZ and its original artwork are associated with Bohemia Interactive and t
 
 Reference mirror: [NextDev65/MiniDayZ](https://github.com/NextDev65/MiniDayZ), `original_docs/`, commit `40ac9cf58af806e2d7c1c0638f6c3214042239b7` (Original 1.4.1). Item and sprite identifiers in generated tables retain their source identity for interoperability and review. Original PNG files, Construct runtime code and the compiled artwork pack are not included in this source repository. The repository’s GPL-3.0 license covers its original implementation; it does not grant new rights to third-party artwork, names or trademarks.
 
+The demonstration GIFs in `docs/media/` are captures produced by CalcDayZ’s actual native renderer on desktop, using deterministic prepared gameplay scenes. They show original Mini DAYZ artwork for documentation and retain that artwork’s original ownership. They are separate from the original resource files and compiled installation pack. Recording details and reproducible capture instructions are in [the media notes](docs/media/README.md).
+
 ## Platform software
 
 The platform backends link against or are built with independently distributed SDKs. Their own license files govern those components:

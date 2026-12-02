@@ -123,6 +123,10 @@ def main():
                      "docs/platforms.md", "docs/verification.md", "docs/native-artifacts.json", "docs/test-results.txt",
                      "docs/reference.md", "docs/architecture.md", "data/headshot_reference.json"]:
             members[name] = (root / name).read_bytes()
+        # Keep README demonstrations and their provenance available offline.
+        for path in sorted((root / "docs/media").rglob("*")):
+            if path.is_file() and path.suffix.lower() in {".gif", ".md", ".json"}:
+                members[path.relative_to(root).as_posix()] = path.read_bytes()
         members["INSTALL.txt"] = ("CalcDayZ " + args.version + " — " + spec["title"] + "\n\n" +
                                   spec["instructions"] + "\nControls and requirements: docs/platforms.md\n"
                                   "Source: https://github.com/maxmixalex/calcdayz\n").encode("utf-8")

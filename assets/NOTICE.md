@@ -44,3 +44,9 @@ index table. World artwork uses consistent 50% nearest-neighbor sampling, with
 footprints round interior dimensions to these cells; generated source dimensions
 and shared-anchor offsets preserve the roof's overhang above that footprint.
 The original exterior switches to its matching interior when the player enters.
+
+The GIFs in `docs/media/` are documentation captures made from the shared native
+renderer on desktop. They show the game artwork in prepared gameplay scenes;
+their inclusion does not change ownership of the depicted artwork. The
+[recording notes](../docs/media/README.md) identify the capture path and describe
+how to reproduce them.

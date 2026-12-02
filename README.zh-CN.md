@@ -4,6 +4,23 @@
 
 CalcDayZ 将 **Mini DAYZ Original 1.4.1** 的生存玩法重写为原生 C11 程序，用同一套游戏核心、像素渲染器和操作界面适配四种彩屏计算器。桌面 SDL2 版本使用相同的核心与界面，供运行和验证。
 
+<!-- demo-gallery -->
+<table width="100%" align="center">
+  <tr>
+    <td width="33%" align="center"><strong>探索与战斗</strong></td>
+    <td width="33%" align="center"><strong>库存与合成</strong></td>
+    <td width="33%" align="center"><strong>竖屏操作</strong></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top"><img src="docs/media/combat.gif" alt="探索与战斗" width="100%"></td>
+    <td width="33%" align="center" valign="top"><img src="docs/media/craft.gif" alt="库存与合成" width="100%"></td>
+    <td width="33%" align="center" valign="top"><img src="docs/media/portrait.gif" alt="竖屏操作" width="100%"></td>
+  </tr>
+</table>
+
+使用实际共享 C 渲染器在桌面捕获，以预设演示场景展示游戏的 20 Hz 模拟流程。横屏为 320×240，竖屏为 320×528。[录制来源与复现方法](docs/media/README.md)。
+<!-- /demo-gallery -->
+
 | 平台 | SDK | 分辨率 | 程序格式 |
 | --- | --- | --- | --- |
 | TI-Nspire CX 系列 | Ndless | 320 × 240 | `.tns` |
@@ -77,4 +94,4 @@ make classpad
 
 参照固定为 [`NextDev65/MiniDayZ`](https://github.com/NextDev65/MiniDayZ/tree/40ac9cf58af806e2d7c1c0638f6c3214042239b7/original_docs) 的 Original 1.4.1，提交 `40ac9cf58af806e2d7c1c0638f6c3214042239b7`。不使用 Plus 或 Reloaded 作为本版本的规则来源。
 
-本仓库新编写的 C 源代码遵循 [GPL-3.0](LICENSE)。Mini DAYZ 名称与原版美术仍归各自权利人所有；原版 PNG、转换后的素材包与 Construct 运行时不嵌入本源码仓库。详见[第三方说明](THIRD_PARTY_NOTICES.md)。
+本仓库新编写的 C 源代码遵循 [GPL-3.0](LICENSE)。Mini DAYZ 名称与原版美术仍归各自权利人所有；原版 PNG、转换后的素材包与 Construct 运行时不嵌入本源码仓库。`docs/media/` 中的说明动图来自原生渲染器捕获，其中原版美术的所有权不变。详见[第三方说明](THIRD_PARTY_NOTICES.md)。

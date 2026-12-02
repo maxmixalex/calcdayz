@@ -4,6 +4,23 @@
 
 CalcDayZ is a native C11 reimplementation of **Mini DAYZ Original 1.4.1** for color graphing calculators. A deterministic survival simulation, an indexed sprite renderer and a shared input-driven interface run through four native SDK backends. The desktop SDL2 build uses the same game and UI for development and verification.
 
+<!-- demo-gallery -->
+<table width="100%" align="center">
+  <tr>
+    <td width="33%" align="center"><strong>Exploration and combat</strong></td>
+    <td width="33%" align="center"><strong>Inventory and crafting</strong></td>
+    <td width="33%" align="center"><strong>Portrait controls</strong></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top"><img src="docs/media/combat.gif" alt="Exploration and combat" width="100%"></td>
+    <td width="33%" align="center" valign="top"><img src="docs/media/craft.gif" alt="Inventory and crafting" width="100%"></td>
+    <td width="33%" align="center" valign="top"><img src="docs/media/portrait.gif" alt="Portrait controls" width="100%"></td>
+  </tr>
+</table>
+
+Desktop captures from the actual shared C renderer, with prepared demonstration scenes and the game’s 20 Hz simulation. Landscape clips are 320×240; the portrait clip is 320×528. [Recording details and reproduction](docs/media/README.md).
+<!-- /demo-gallery -->
+
 | Target | Native SDK | Display | Program format |
 | --- | --- | --- | --- |
 | TI-Nspire CX family | Ndless | 320 × 240 | `.tns` |
@@ -76,4 +93,4 @@ For a repeatable desktop run and a lossless screenshot:
 
 The reference is Original 1.4.1 in [`NextDev65/MiniDayZ`](https://github.com/NextDev65/MiniDayZ/tree/40ac9cf58af806e2d7c1c0638f6c3214042239b7/original_docs), pinned to commit `40ac9cf58af806e2d7c1c0638f6c3214042239b7`. The Plus and Reloaded directories are not inputs. [Reference notes](docs/reference.md) document conversion, numerical units and source-derived weapon rules.
 
-The C sources in this repository are covered by [GPL-3.0](LICENSE). Mini DAYZ names and original artwork remain the property of their respective owners. Original PNGs, converted artwork packs and the Construct runtime are not embedded in this source repository. See [third-party notices](THIRD_PARTY_NOTICES.md).
+The C sources in this repository are covered by [GPL-3.0](LICENSE). Mini DAYZ names and original artwork remain the property of their respective owners. Original PNGs, converted artwork packs and the Construct runtime are not embedded in this source repository. The documentation GIFs in `docs/media/` are captures of the native renderer and show original artwork whose ownership remains unchanged. See [third-party notices](THIRD_PARTY_NOTICES.md).
