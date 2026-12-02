@@ -6,14 +6,14 @@ All four native formats have been produced with the SDKs below. A successful cro
 
 ## Pinned toolchains
 
-| Target | SDK used | Compiler used for the local build | Reproducibility pin |
+| Target | SDK used | Compiler used for the final CI artifacts | Reproducibility pin |
 | --- | --- | --- | --- |
 | TI-84 Plus CE | [CE Toolchain v15.0](https://github.com/CE-Programming/toolchain/releases/tag/v15.0), CE Libraries v15.0 | Official LLVM/eZ80 compiler distributed in CEdev-Linux | Toolchain SHA256 `85f4794a617b134249a9cba8a084414e86e16d2a68377b1d72ace30c636dbdf9` |
-| TI-Nspire CX | [Ndless SDK](https://github.com/ndless-nspire/Ndless) | `arm-none-eabi-gcc` 14.2.1, ARM926EJ-S | Ndless commit `37d61aa22762171ffc9b0abf2565f13d09aec70f` |
+| TI-Nspire CX | [Ndless SDK](https://github.com/ndless-nspire/Ndless) | `arm-none-eabi-gcc` 13.2.1, ARM926EJ-S | Ndless commit `37d61aa22762171ffc9b0abf2565f13d09aec70f` |
 | Casio fx-CG10/20/50 | [fxSDK](https://gitea.planet-casio.com/Lephenixnoir/fxsdk) 2.11.0, [gint](https://gitea.planet-casio.com/Lephenixnoir/gint) 2.11.0 | `sh-elf-gcc` 14.1.0, SH4 without FPU | `manawyrm/fxsdk@sha256:95992227534aafd37904420aed135c24a12d3a47c589b6b44093dd1554dbc78d` |
 | Casio ClassPad II | [Hollyhock-2 SDK](https://github.com/SnailMath/hollyhock-2) | Same big-endian `sh-elf-gcc` 14.1.0 | Hollyhock commit `19429c6a17039d7f9d2ea52ca6653e25ac59569b` |
 
-The fxSDK image's [Dockerfile](https://github.com/Manawyrm/fxsdk-docker) builds the real SH toolchain, fxlibc, OpenLibm and gint. The digest pins the amd64 image used for the verified compiler/libraries. Hollyhock uses that SH compiler with its own SDK; it does not link against gint. Native ARM GCC packages can differ across distributions, so record `arm-none-eabi-gcc --version` when reproducing a build. CI pins the Ndless SDK revision and uses Ubuntu 24.04's packaged ARM compiler.
+The fxSDK image's [Dockerfile](https://github.com/Manawyrm/fxsdk-docker) builds the real SH toolchain, fxlibc, OpenLibm and gint. The digest pins the amd64 image used for the verified compiler/libraries. Hollyhock uses that SH compiler with its own SDK; it does not link against gint. Native ARM GCC packages can differ across distributions, so record `arm-none-eabi-gcc --version` when reproducing a build. CI pins the Ndless SDK revision and uses Ubuntu 24.04's ARM compiler package `15:13.2.rel1-2`; the final ELF confirms GCC 13.2.1. Earlier local confirmation used GCC 14.2.1. The final installation packages use the artifacts from the successful CI run recorded in [the verification report](verification.md).
 
 `tools/install_sdk.sh` installs SDK files into a chosen directory, verifies CE download checksums, and refuses to silently replace an existing checkout at a different revision. It does not install operating-system packages. The CI workflow is `.github/workflows/build.yml`; build artifacts expire after one day.
 
