@@ -49,7 +49,8 @@ nspire)
     export PATH="$ndless_sdk/bin:$PATH"
     # PATH_MAX is absent in some stock embedded newlib distributions.
     make -C "$ndless_sdk/libsyscalls" -j2 \
-        CFLAGS='-mcpu=arm926ej-s -std=c11 -nostdlib -O3 -fPIE -mlong-calls -Wall -Werror -I ../include/ -I ../thirdparty/nspire-io/include/ -D_TINSPIRE -DPATH_MAX=1024 -ffunction-sections -fdata-sections'
+        CFLAGS='-mcpu=arm926ej-s -std=c11 -nostdlib -O3 -fPIE -mlong-calls -Wall -Werror -I ../include/ -I ../thirdparty/nspire-io/include/ -D_TINSPIRE -DPATH_MAX=1024 -ffunction-sections -fdata-sections' \
+        CXXFLAGS='-mcpu=arm926ej-s -std=c++11 -nostdlib -O3 -fPIE -fno-exceptions -fno-rtti -mlong-calls -Wall -Werror -I ../include/ -I ../thirdparty/nspire-io/include/ -D_TINSPIRE -DPATH_MAX=1024 -ffunction-sections -fdata-sections'
     make -C "$ndless_sdk/libndls" -j2
     make -C "$ndless_sdk/thirdparty" nspireio zlib
     make -C "$ndless_sdk/system"
