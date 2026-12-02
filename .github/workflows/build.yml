@@ -1,0 +1,137 @@
+name: Native builds and portable verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: build-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  host:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install host build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libsdl2-dev
+          python3 -m pip install Pillow==13.0.0
+      - name: Compile original artwork
+        run: bash tools/prepare_assets.sh "$RUNNER_TEMP/original"
+      - name: Compile and test core, UI, renderer and save recovery
+        run: |
+          make desktop test
+          mkdir -p build/captures
+          build/tests/test_render build/captures
+          python3 tests/render_screens.py build/captures
+          build/desktop/calcdayz --headless --screen play --ticks 2000 --benchmark --script
+      - uses: actions/upload-artifact@v4
+        with:
+          name: compiled-artwork
+          retention-days: 1
+          path: |
+            assets/calcdayz.cdza
+            assets/calcdayz.manifest.json
+            include/cdz/asset_ids.h
+            src/render/palette.c
+      - uses: actions/upload-artifact@v4
+        with:
+          name: desktop-verification
+          retention-days: 1
+          path: |
+            build/desktop/calcdayz
+            build/captures/*.png
+  ce:
+    needs: host
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: compiled-artwork
+      - name: Install CE Toolchain v15.0 and matching runtime libraries
+        run: bash tools/install_sdk.sh ce "$RUNNER_TEMP/sdk"
+      - name: Build actual eZ80 program and archived artwork AppVars
+        run: |
+          export PATH="$RUNNER_TEMP/sdk/CEdev/bin:$PATH"
+          make ce
+      - uses: actions/upload-artifact@v4
+        with:
+          name: native-ce
+          retention-days: 1
+          path: build/ce
+  nspire:
+    needs: host
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: compiled-artwork
+      - name: Install ARM build prerequisites
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-dev libboost-program-options-dev zlib1g-dev
+      - name: Build pinned Ndless SDK and actual TNS
+        run: |
+          bash tools/install_sdk.sh nspire "$RUNNER_TEMP/sdk"
+          export PATH="$RUNNER_TEMP/sdk/Ndless/ndless-sdk/bin:$PATH"
+          make nspire
+      - uses: actions/upload-artifact@v4
+        with:
+          name: native-nspire
+          retention-days: 1
+          path: build/nspire
+  sh:
+    needs: host
+    runs-on: ubuntu-24.04
+    container:
+      image: manawyrm/fxsdk@sha256:95992227534aafd37904420aed135c24a12d3a47c589b6b44093dd1554dbc78d
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: compiled-artwork
+      - name: Compile fxSDK/gint G3A and Hollyhock binary
+        shell: bash
+        run: |
+          export PATH="/root/.local/bin:/root/.local/share/fxsdk/sysroot/bin:$PATH"
+          make cg
+          bash tools/install_sdk.sh classpad /tmp/calcdayz-sdk
+          make classpad CROSS=sh-elf- SDK_DIR=/tmp/calcdayz-sdk/hollyhock-2/sdk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: native-sh
+          retention-days: 1
+          path: |
+            build/cg
+            build/classpad
+  inventory:
+    needs: [ce, nspire, sh]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: native-ce
+          path: build/ce
+      - uses: actions/download-artifact@v4
+        with:
+          name: native-nspire
+          path: build/nspire
+      - uses: actions/download-artifact@v4
+        with:
+          name: native-sh
+          path: build
+      - name: Verify target architectures, containers, static RAM and install budget
+        run: python3 tools/artifact_report.py --strict --output build/artifact-report.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: native-artifact-report
+          retention-days: 1
+          path: build/artifact-report.json

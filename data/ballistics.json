@@ -1,0 +1,261 @@
+{
+  "151": {
+    "speed": 600,
+    "range": 360,
+    "noise": 300,
+    "silenced_noise": 0,
+    "projectile_type": 177
+  },
+  "152": {
+    "speed": 700,
+    "range": 360,
+    "noise": 300,
+    "silenced_noise": 0,
+    "projectile_type": 250
+  },
+  "153": {
+    "speed": 800,
+    "range": 360,
+    "noise": 350,
+    "silenced_noise": 0,
+    "projectile_type": 236
+  },
+  "154": {
+    "speed": 700,
+    "range": 360,
+    "noise": 400,
+    "silenced_noise": 0,
+    "projectile_type": 218
+  },
+  "155": {
+    "speed": 700,
+    "range": 360,
+    "noise": 400,
+    "silenced_noise": 0,
+    "projectile_type": 218
+  },
+  "156": {
+    "speed": 1000,
+    "range": 360,
+    "noise": 450,
+    "silenced_noise": 0,
+    "projectile_type": 179
+  },
+  "157": {
+    "speed": 1000,
+    "range": 360,
+    "noise": 400,
+    "silenced_noise": 0,
+    "projectile_type": 244
+  },
+  "158": {
+    "speed": 800,
+    "range": 360,
+    "noise": 350,
+    "silenced_noise": 0,
+    "projectile_type": 183
+  },
+  "159": {
+    "speed": 800,
+    "range": 360,
+    "noise": 400,
+    "silenced_noise": 0,
+    "projectile_type": 235
+  },
+  "160": {
+    "speed": 800,
+    "range": 360,
+    "noise": 350,
+    "silenced_noise": 0,
+    "projectile_type": 234
+  },
+  "161": {
+    "speed": 800,
+    "range": 360,
+    "noise": 350,
+    "silenced_noise": 0,
+    "projectile_type": 234
+  },
+  "162": {
+    "speed": 800,
+    "range": 360,
+    "noise": 350,
+    "silenced_noise": 0,
+    "projectile_type": 271
+  },
+  "163": {
+    "speed": 550,
+    "range": 360,
+    "noise": 0,
+    "silenced_noise": 0,
+    "projectile_type": 388
+  },
+  "164": {
+    "speed": 550,
+    "range": 360,
+    "noise": 0,
+    "silenced_noise": 0,
+    "projectile_type": 388
+  },
+  "165": {
+    "speed": 600,
+    "range": 360,
+    "noise": 0,
+    "silenced_noise": 0,
+    "projectile_type": 459
+  },
+  "166": {
+    "speed": 700,
+    "range": 360,
+    "noise": 100,
+    "silenced_noise": 0,
+    "projectile_type": 460
+  },
+  "167": {
+    "speed": 800,
+    "range": 360,
+    "noise": 350,
+    "silenced_noise": 0,
+    "projectile_type": 461
+  },
+  "168": {
+    "speed": 1000,
+    "range": 360,
+    "noise": 450,
+    "silenced_noise": 0,
+    "projectile_type": 556
+  },
+  "169": {
+    "speed": 800,
+    "range": 360,
+    "noise": 350,
+    "silenced_noise": 0,
+    "projectile_type": 555
+  },
+  "170": {
+    "speed": 800,
+    "range": 360,
+    "noise": 300,
+    "silenced_noise": 0,
+    "projectile_type": 703
+  },
+  "171": {
+    "speed": 700,
+    "range": 360,
+    "noise": 400,
+    "silenced_noise": 0,
+    "projectile_type": 218
+  },
+  "172": {
+    "speed": 1000,
+    "range": 360,
+    "noise": 400,
+    "silenced_noise": 0,
+    "projectile_type": 179
+  },
+  "173": {
+    "speed": 800,
+    "range": 360,
+    "noise": 350,
+    "silenced_noise": 0,
+    "projectile_type": 756
+  },
+  "174": {
+    "speed": 800,
+    "range": 360,
+    "noise": 350,
+    "silenced_noise": 0,
+    "projectile_type": 235
+  },
+  "175": {
+    "speed": 800,
+    "range": 360,
+    "noise": 350,
+    "silenced_noise": 0,
+    "projectile_type": 766
+  },
+  "176": {
+    "speed": 700,
+    "range": 360,
+    "noise": 300,
+    "silenced_noise": 0,
+    "projectile_type": 250
+  },
+  "177": {
+    "speed": 800,
+    "range": 360,
+    "noise": 350,
+    "silenced_noise": 0,
+    "projectile_type": 183
+  },
+  "178": {
+    "speed": 700,
+    "range": 360,
+    "noise": 400,
+    "silenced_noise": 0,
+    "projectile_type": 218
+  },
+  "179": {
+    "speed": 600,
+    "range": 360,
+    "noise": 350,
+    "silenced_noise": 0,
+    "projectile_type": 177
+  },
+  "180": {
+    "speed": 800,
+    "range": 360,
+    "noise": 400,
+    "silenced_noise": 0,
+    "projectile_type": 461
+  },
+  "181": {
+    "speed": 600,
+    "range": 360,
+    "noise": 300,
+    "silenced_noise": 0,
+    "projectile_type": 177
+  },
+  "182": {
+    "speed": 600,
+    "range": 360,
+    "noise": 0,
+    "silenced_noise": 0,
+    "projectile_type": 177
+  },
+  "183": {
+    "speed": 800,
+    "range": 360,
+    "noise": 350,
+    "silenced_noise": 0,
+    "projectile_type": 879
+  },
+  "184": {
+    "speed": 800,
+    "range": 360,
+    "noise": 350,
+    "silenced_noise": 0,
+    "projectile_type": 881
+  },
+  "185": {
+    "speed": 700,
+    "range": 360,
+    "noise": 0,
+    "silenced_noise": 0,
+    "projectile_type": 880
+  },
+  "186": {
+    "speed": 1000,
+    "range": 360,
+    "noise": 450,
+    "silenced_noise": 0,
+    "projectile_type": 883
+  },
+  "187": {
+    "speed": 750,
+    "range": 360,
+    "noise": 350,
+    "silenced_noise": 0,
+    "projectile_type": 882
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "hardware_fps": "not measured",
+  "hardware_two_hour_session": "not measured",
+  "targets": {
+    "ce": {
+      "machine": 220,
+      "code_and_static_bytes": 127873,
+      "bss_bytes": 36394,
+      "sections": [
+        {
+          "name": ".header",
+          "bytes": 17,
+          "address": "0xd1a87f",
+          "zero_fill": false
+        },
+        {
+          "name": ".init",
+          "bytes": 330,
+          "address": "0xd1a890",
+          "zero_fill": false
+        },
+        {
+          "name": ".text",
+          "bytes": 116006,
+          "address": "0xd1a9da",
+          "zero_fill": false
+        },
+        {
+          "name": ".rodata",
+          "bytes": 11520,
+          "address": "0xd36f00",
+          "zero_fill": false
+        },
+        {
+          "name": ".bss",
+          "bytes": 36394,
+          "address": "0xd052c6",
+          "zero_fill": true
+        }
+      ],
+      "built": true,
+      "artifacts": [
+        {
+          "file": "build/ce/CDZ.8xp",
+          "bytes": 315,
+          "sha256": "a98d9ca2c040bf58cc64b13fd72849c5ba755818b84fb416258e7d599c59a1f4",
+          "transport_checksum": "valid",
+          "archived": true
+        },
+        {
+          "file": "build/ce/CDZ.8xp.0.8xv",
+          "bytes": 65308,
+          "sha256": "0074ebfabf07e97d2a7a674546613da47eb90d018a2d49ac9efdae99c58f174b",
+          "transport_checksum": "valid",
+          "archived": true
+        },
+        {
+          "file": "build/ce/CDZ.8xp.1.8xv",
+          "bytes": 6674,
+          "sha256": "0653ef00cfaa9aa9d8de61b453bc730bd117c1e4bb893f7c3e007542f3f2a7a9",
+          "transport_checksum": "valid",
+          "archived": true
+        }
+      ],
+      "asset_transport_bytes": 1650949,
+      "asset_appvars": 28,
+      "runtime_libraries": [
+        {
+          "file": "build/ce/dependencies/clibs.8xg",
+          "bytes": 37540,
+          "sha256": "450bdefb41fe263f8d2d161b7cf431bbf99711f2ef78f02f796d530ed12dfbf0",
+          "transport_checksum": "valid"
+        }
+      ],
+      "runtime_library_bytes": 37540,
+      "catalog_appvars": [
+        {
+          "file": "build/ce/data/CDZDATA.8xv",
+          "bytes": 5738,
+          "sha256": "7d396277991ee8e8d13b13d0cf056d3db7e3a34e2418ba98f208a24c08417076",
+          "transport_checksum": "valid",
+          "archived": true
+        }
+      ],
+      "catalog_transport_bytes": 5738,
+      "installation_bytes": 1766524,
+      "application_heap_allocations_in_source": 0,
+      "temporary_save_appvar_max_bytes": 4096,
+      "bss_and_save_buffer_bytes": 40490,
+      "linker_bss_heap_arena_bytes": 49152,
+      "stack_and_os_transient_peak": "requires emulator or device measurement",
+      "optimization_goal": {
+        "code_and_static_bytes": 65536,
+        "met": false,
+        "hard_limit": false
+      },
+      "limits": {
+        "bss_and_heap": 49152,
+        "installation": 2621440
+      },
+      "checks": {
+        "bss_and_save_buffer": true,
+        "installation": true,
+        "assets_archived": true,
+        "catalog_archived": true,
+        "catalog_matches_reviewed_items": true,
+        "executable_chunks_archived": true,
+        "memory_map": true
+      },
+      "memory_map": {
+        "address_ranges_half_open": {
+          "os_low_reserved": [
+            "0xd00000",
+            "0xd052c6"
+          ],
+          "bss_heap_arena": [
+            "0xd052c6",
+            "0xd112c6"
+          ],
+          "private_stack": [
+            "0xd112c6",
+            "0xd13fd8"
+          ],
+          "os_stack_reserved": [
+            "0xd13fd8",
+            "0xd1a87f"
+          ],
+          "decompressed_program": [
+            "0xd1a87f",
+            "0xd39c00"
+          ],
+          "os_user_ram_limit": "0xd3ffff",
+          "lcd_buffer_a": [
+            "0xd40000",
+            "0xd52c00"
+          ],
+          "lcd_buffer_b": [
+            "0xd52c00",
+            "0xd65800"
+          ]
+        },
+        "private_stack_capacity_bytes": 11538,
+        "private_stack_peak": "not measured; entry.s sets/restores SP and refuses an overlapping OS stack",
+        "dynamic_library_code_upper_bound_bytes": 12809,
+        "required_libraries": {
+          "GRAPHX": 10419,
+          "FILEIOC": 2306,
+          "KEYPADC": 84
+        },
+        "temporary_save_appvar_max_bytes": 4096,
+        "reserved_user_ram_for_vat_and_os_bytes": 8192,
+        "additional_user_ram_margin_bytes": 502,
+        "lcd_bytes_outside_general_ram": 153600,
+        "asset_payload_ram_bytes": 0,
+        "condition": "Game and artwork archived; unrelated user RAM variables may need archiving. OS allocation checks remain authoritative.",
+        "checks": {
+          "sections_do_not_overlap": true,
+          "bss_in_scratch_arena": true,
+          "scratch_arena_at_most_48k": true,
+          "private_stack_separated": true,
+          "program_in_user_ram": true,
+          "required_library_versions": true,
+          "program_libraries_save_and_os_reserve_fit": true
+        },
+        "passed": true
+      }
+    },
+    "nspire": {
+      "machine": 40,
+      "code_and_static_bytes": 107856,
+      "bss_bytes": 33032,
+      "sections": [
+        {
+          "name": ".text",
+          "bytes": 90008,
+          "address": "0x0",
+          "zero_fill": false
+        },
+        {
+          "name": ".got",
+          "bytes": 44,
+          "address": "0x15f98",
+          "zero_fill": false
+        },
+        {
+          "name": ".data",
+          "bytes": 17804,
+          "address": "0x15fc8",
+          "zero_fill": false
+        },
+        {
+          "name": ".bss",
+          "bytes": 33032,
+          "address": "0x1a554",
+          "zero_fill": true
+        }
+      ],
+      "built": true,
+      "artifacts": [
+        {
+          "file": "build/nspire/CalcDayZ.tns",
+          "bytes": 111688,
+          "sha256": "1b63717659d4d6dfbf1319932c4776dd3f03cb3aed96a1a9c1d561486c1fe595"
+        }
+      ]
+    },
+    "cg": {
+      "machine": 42,
+      "code_and_static_bytes": 109952,
+      "bss_bytes": 37312,
+      "sections": [
+        {
+          "name": ".text",
+          "bytes": 87780,
+          "address": "0x300000",
+          "zero_fill": false
+        },
+        {
+          "name": ".gint.blocks",
+          "bytes": 352,
+          "address": "0x3156f0",
+          "zero_fill": false
+        },
+        {
+          "name": ".gint.drivers",
+          "bytes": 432,
+          "address": "0x315850",
+          "zero_fill": false
+        },
+        {
+          "name": ".rodata",
+          "bytes": 21148,
+          "address": "0x315a00",
+          "zero_fill": false
+        },
+        {
+          "name": ".bss",
+          "bytes": 37200,
+          "address": "0x8101400",
+          "zero_fill": true
+        },
+        {
+          "name": ".data",
+          "bytes": 80,
+          "address": "0x810a550",
+          "zero_fill": false
+        },
+        {
+          "name": ".data.4",
+          "bytes": 0,
+          "address": "0x810a5a0",
+          "zero_fill": false
+        },
+        {
+          "name": ".ilram",
+          "bytes": 160,
+          "address": "0xe5200000",
+          "zero_fill": false
+        },
+        {
+          "name": ".gint.bss",
+          "bytes": 112,
+          "address": "0x810a5a0",
+          "zero_fill": true
+        }
+      ],
+      "built": true,
+      "artifacts": [
+        {
+          "file": "build/cg/CalcDayZ.g3a",
+          "bytes": 138640,
+          "sha256": "a9bbbc6a1f67eb2e90361a65b2f38b13568bfecc83ab2843d150afa8776d4c10"
+        }
+      ]
+    },
+    "classpad": {
+      "machine": 42,
+      "code_and_static_bytes": 83652,
+      "bss_bytes": 32148,
+      "sections": [
+        {
+          "name": ".text",
+          "bytes": 83456,
+          "address": "0x8c052800",
+          "zero_fill": false
+        },
+        {
+          "name": ".data",
+          "bytes": 4,
+          "address": "0x8c066e00",
+          "zero_fill": false
+        },
+        {
+          "name": ".bss",
+          "bytes": 32148,
+          "address": "0x8c066e04",
+          "zero_fill": true
+        },
+        {
+          "name": ".bootstrap.start",
+          "bytes": 16,
+          "address": "0x8cff0000",
+          "zero_fill": false
+        },
+        {
+          "name": ".hollyhock_name",
+          "bytes": 9,
+          "address": "0x8cff0010",
+          "zero_fill": false
+        },
+        {
+          "name": ".hollyhock_description",
+          "bytes": 18,
+          "address": "0x8cff001c",
+          "zero_fill": false
+        },
+        {
+          "name": ".hollyhock_author",
+          "bytes": 22,
+          "address": "0x8cff0030",
+          "zero_fill": false
+        },
+        {
+          "name": ".hollyhock_version",
+          "bytes": 6,
+          "address": "0x8cff0048",
+          "zero_fill": false
+        },
+        {
+          "name": ".bootstrap.text",
+          "bytes": 100,
+          "address": "0x8cff0050",
+          "zero_fill": false
+        },
+        {
+          "name": ".bootstrap.data",
+          "bytes": 21,
+          "address": "0x8cff00b4",
+          "zero_fill": false
+        }
+      ],
+      "built": true,
+      "artifacts": [
+        {
+          "file": "build/classpad/CalcDayZ.bin",
+          "bytes": 201,
+          "sha256": "aa7cd6fe03f688cb088749c5944bd25c91a7398a7529aebbd175a781a7eb4e41",
+          "load_address": "0x8cff0000"
+        },
+        {
+          "file": "build/classpad/calcdayz.code",
+          "bytes": 83460,
+          "sha256": "d1e8ef4c2e7b3d6ffc3014de3707ebb7fc96506131b547219e76bcfc5a23b34d"
+        }
+      ]
+    }
+  },
+  "static_checks_passed": true
+}

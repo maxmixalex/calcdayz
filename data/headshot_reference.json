@@ -1,0 +1,1215 @@
+{
+  "source_commit": "40ac9cf58af806e2d7c1c0638f6c3214042239b7",
+  "source_directory": "original_docs",
+  "scope_values": {
+    "0": "unconditional while fully aimed",
+    "1": "RDS",
+    "2": "PU",
+    "3": "PSO",
+    "4": "ACOG",
+    "5": "Long range scope"
+  },
+  "eligibility_condition": "dispersion_angle == dispersion_default",
+  "weapons": {
+    "151": {
+      "name": "FNX pistol",
+      "projectile_type": 177,
+      "eligible_events": [
+        {
+          "event_id": 193543871255428,
+          "projectile": 177,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {}
+    },
+    "152": {
+      "name": "Colt 1911",
+      "projectile_type": 250,
+      "eligible_events": [
+        {
+          "event_id": 754556564410817,
+          "projectile": 250,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {}
+    },
+    "153": {
+      "name": "Magnum",
+      "projectile_type": 236,
+      "eligible_events": [
+        {
+          "event_id": 607390306406105,
+          "projectile": 236,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {}
+    },
+    "154": {
+      "name": "IZH-43",
+      "projectile_type": 218,
+      "eligible_events": [],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": false,
+      "scope_bonus": {}
+    },
+    "155": {
+      "name": "Remington shotgun",
+      "projectile_type": 218,
+      "eligible_events": [],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": false,
+      "scope_bonus": {}
+    },
+    "156": {
+      "name": "Mosin Nagant",
+      "projectile_type": 179,
+      "eligible_events": [
+        {
+          "event_id": 344105724413273,
+          "projectile": 179,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 999887937962867,
+          "projectile": 179,
+          "value": 15,
+          "scope": 2,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 2)"
+          ]
+        },
+        {
+          "event_id": 911122742632361,
+          "projectile": 179,
+          "value": 30,
+          "scope": 5,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 5)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "2": 15,
+        "5": 30
+      }
+    },
+    "157": {
+      "name": "SKS",
+      "projectile_type": 244,
+      "eligible_events": [
+        {
+          "event_id": 404127304365619,
+          "projectile": 244,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 577902447984494,
+          "projectile": 244,
+          "value": 10,
+          "scope": 2,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 2)"
+          ]
+        },
+        {
+          "event_id": 951412386413174,
+          "projectile": 244,
+          "value": 20,
+          "scope": 5,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 5)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "2": 10,
+        "5": 20
+      }
+    },
+    "158": {
+      "name": "M4 carbine",
+      "projectile_type": 183,
+      "eligible_events": [
+        {
+          "event_id": 975930431730300,
+          "projectile": 183,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 825429929977449,
+          "projectile": 183,
+          "value": 10,
+          "scope": 4,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 4)"
+          ]
+        },
+        {
+          "event_id": 195694844857899,
+          "projectile": 183,
+          "value": 5,
+          "scope": 1,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 1)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "4": 10,
+        "1": 5
+      }
+    },
+    "159": {
+      "name": "AKM",
+      "projectile_type": 235,
+      "eligible_events": [
+        {
+          "event_id": 204292136800990,
+          "projectile": 235,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 995138473144048,
+          "projectile": 235,
+          "value": 10,
+          "scope": 3,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 3)"
+          ]
+        },
+        {
+          "event_id": 319102720202568,
+          "projectile": 235,
+          "value": 5,
+          "scope": 1,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 1)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "3": 10,
+        "1": 5
+      }
+    },
+    "160": {
+      "name": "AK-74",
+      "projectile_type": 234,
+      "eligible_events": [
+        {
+          "event_id": 434327651201818,
+          "projectile": 234,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 439319969482208,
+          "projectile": 234,
+          "value": 10,
+          "scope": 3,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 3)"
+          ]
+        },
+        {
+          "event_id": 146537295163282,
+          "projectile": 234,
+          "value": 5,
+          "scope": 1,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 1)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "3": 10,
+        "1": 5
+      }
+    },
+    "161": {
+      "name": "AKs-74u",
+      "projectile_type": 234,
+      "eligible_events": [
+        {
+          "event_id": 393376859189757,
+          "projectile": 234,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 680588113018199,
+          "projectile": 234,
+          "value": 10,
+          "scope": 3,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 3)"
+          ]
+        },
+        {
+          "event_id": 492821502877087,
+          "projectile": 234,
+          "value": 5,
+          "scope": 1,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 1)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "3": 10,
+        "1": 5
+      }
+    },
+    "162": {
+      "name": "L85",
+      "projectile_type": 271,
+      "eligible_events": [
+        {
+          "event_id": 404587158911341,
+          "projectile": 271,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 977917373544496,
+          "projectile": 271,
+          "value": 10,
+          "scope": 4,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 4)"
+          ]
+        },
+        {
+          "event_id": 331503718148296,
+          "projectile": 271,
+          "value": 5,
+          "scope": 1,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 1)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "4": 10,
+        "1": 5
+      }
+    },
+    "163": {
+      "name": "Improvised bow",
+      "projectile_type": 388,
+      "eligible_events": [
+        {
+          "event_id": 603727109616934,
+          "projectile": 387,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        },
+        {
+          "event_id": 317980687363319,
+          "projectile": 388,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {}
+    },
+    "164": {
+      "name": "Crossbow",
+      "projectile_type": 388,
+      "eligible_events": [
+        {
+          "event_id": 174915731627676,
+          "projectile": 387,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        },
+        {
+          "event_id": 774337267840368,
+          "projectile": 388,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {}
+    },
+    "165": {
+      "name": "Amphibia pistol",
+      "projectile_type": 459,
+      "eligible_events": [
+        {
+          "event_id": 312660337514521,
+          "projectile": 459,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {}
+    },
+    "166": {
+      "name": "Sporter 22",
+      "projectile_type": 460,
+      "eligible_events": [
+        {
+          "event_id": 263481438430044,
+          "projectile": 460,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {}
+    },
+    "167": {
+      "name": "Repeater",
+      "projectile_type": 461,
+      "eligible_events": [
+        {
+          "event_id": 165617186992527,
+          "projectile": 461,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {}
+    },
+    "168": {
+      "name": "SVD",
+      "projectile_type": 556,
+      "eligible_events": [
+        {
+          "event_id": 755825788334822,
+          "projectile": 556,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 825280833189426,
+          "projectile": 556,
+          "value": 15,
+          "scope": 3,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 3)"
+          ]
+        },
+        {
+          "event_id": 706772623123850,
+          "projectile": 556,
+          "value": 30,
+          "scope": 5,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 5)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "3": 15,
+        "5": 30
+      }
+    },
+    "169": {
+      "name": "MP5k",
+      "projectile_type": 555,
+      "eligible_events": [
+        {
+          "event_id": 652780722570369,
+          "projectile": 555,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 812348331647317,
+          "projectile": 555,
+          "value": 10,
+          "scope": 4,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 4)"
+          ]
+        },
+        {
+          "event_id": 894128504075957,
+          "projectile": 555,
+          "value": 5,
+          "scope": 1,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 1)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "4": 10,
+        "1": 5
+      }
+    },
+    "170": {
+      "name": "Glock",
+      "projectile_type": 703,
+      "eligible_events": [
+        {
+          "event_id": 729011985984963,
+          "projectile": 703,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {}
+    },
+    "171": {
+      "name": "Sawed-off Izh-43",
+      "projectile_type": 218,
+      "eligible_events": [],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": false,
+      "scope_bonus": {}
+    },
+    "172": {
+      "name": "Sawed-off Mosin",
+      "projectile_type": 179,
+      "eligible_events": [
+        {
+          "event_id": 593588778623768,
+          "projectile": 179,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {}
+    },
+    "173": {
+      "name": "UMP-45",
+      "projectile_type": 756,
+      "eligible_events": [
+        {
+          "event_id": 266416450815871,
+          "projectile": 756,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 668864609227765,
+          "projectile": 756,
+          "value": 10,
+          "scope": 4,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 4)"
+          ]
+        },
+        {
+          "event_id": 162981433612855,
+          "projectile": 756,
+          "value": 5,
+          "scope": 1,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 1)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "4": 10,
+        "1": 5
+      }
+    },
+    "174": {
+      "name": "RPK",
+      "projectile_type": 235,
+      "eligible_events": [
+        {
+          "event_id": 411444224522363,
+          "projectile": 235,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 121422321612789,
+          "projectile": 235,
+          "value": 10,
+          "scope": 3,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 3)"
+          ]
+        },
+        {
+          "event_id": 363805732521235,
+          "projectile": 235,
+          "value": 5,
+          "scope": 1,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 1)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "3": 10,
+        "1": 5
+      }
+    },
+    "175": {
+      "name": "FN-CAL",
+      "projectile_type": 766,
+      "eligible_events": [
+        {
+          "event_id": 711383280180318,
+          "projectile": 766,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 381592067982543,
+          "projectile": 766,
+          "value": 10,
+          "scope": 4,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 4)"
+          ]
+        },
+        {
+          "event_id": 727398106009322,
+          "projectile": 766,
+          "value": 5,
+          "scope": 1,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 1)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "4": 10,
+        "1": 5
+      }
+    },
+    "176": {
+      "name": "Engraved Colt",
+      "projectile_type": 250,
+      "eligible_events": [
+        {
+          "event_id": 211595085174616,
+          "projectile": 250,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {}
+    },
+    "177": {
+      "name": "AUG",
+      "projectile_type": 183,
+      "eligible_events": [
+        {
+          "event_id": 171435890941460,
+          "projectile": 183,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 965281571377304,
+          "projectile": 183,
+          "value": 5,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "0": 5
+      }
+    },
+    "178": {
+      "name": "Saiga 12k",
+      "projectile_type": 218,
+      "eligible_events": [],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": false,
+      "scope_bonus": {}
+    },
+    "179": {
+      "name": "MAC-10",
+      "projectile_type": 177,
+      "eligible_events": [
+        {
+          "event_id": 199362504205857,
+          "projectile": 177,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {}
+    },
+    "180": {
+      "name": "Mare's Leg",
+      "projectile_type": 461,
+      "eligible_events": [
+        {
+          "event_id": 506751703815853,
+          "projectile": 461,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {}
+    },
+    "181": {
+      "name": "PM",
+      "projectile_type": 177,
+      "eligible_events": [
+        {
+          "event_id": 695459898491867,
+          "projectile": 177,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {}
+    },
+    "182": {
+      "name": "PB",
+      "projectile_type": 177,
+      "eligible_events": [
+        {
+          "event_id": 478103461200834,
+          "projectile": 177,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {}
+    },
+    "183": {
+      "name": "Bizon",
+      "projectile_type": 879,
+      "eligible_events": [
+        {
+          "event_id": 691979690195884,
+          "projectile": 879,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 521983061790778,
+          "projectile": 879,
+          "value": 5,
+          "scope": 1,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 1)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "1": 5
+      }
+    },
+    "184": {
+      "name": "Groza",
+      "projectile_type": 881,
+      "eligible_events": [
+        {
+          "event_id": 912909548322574,
+          "projectile": 881,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 490545548427548,
+          "projectile": 881,
+          "value": 10,
+          "scope": 3,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 3)"
+          ]
+        },
+        {
+          "event_id": 475089153295606,
+          "projectile": 881,
+          "value": 5,
+          "scope": 1,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 1)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "3": 10,
+        "1": 5
+      }
+    },
+    "185": {
+      "name": "VSS",
+      "projectile_type": 880,
+      "eligible_events": [
+        {
+          "event_id": 794786516619598,
+          "projectile": 880,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 453149011786978,
+          "projectile": 880,
+          "value": 25,
+          "scope": 3,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 3)"
+          ]
+        },
+        {
+          "event_id": 362314606824718,
+          "projectile": 880,
+          "value": 10,
+          "scope": 1,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 1)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "3": 25,
+        "1": 10
+      }
+    },
+    "186": {
+      "name": "SV-98",
+      "projectile_type": 883,
+      "eligible_events": [
+        {
+          "event_id": 557805729881885,
+          "projectile": 883,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 664462891158430,
+          "projectile": 883,
+          "value": 5,
+          "scope": 1,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 1)"
+          ]
+        },
+        {
+          "event_id": 217660740348933,
+          "projectile": 883,
+          "value": 25,
+          "scope": 3,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 3)"
+          ]
+        },
+        {
+          "event_id": 235630294744298,
+          "projectile": 883,
+          "value": 40,
+          "scope": 5,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)",
+            "909.CompareInstanceVar(16, 0, 5)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "1": 5,
+        "3": 25,
+        "5": 40
+      }
+    },
+    "187": {
+      "name": "Madsen",
+      "projectile_type": 882,
+      "eligible_events": [
+        {
+          "event_id": 988082950469871,
+          "projectile": 882,
+          "value": 1,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "bonus_events": [
+        {
+          "event_id": 197397499176066,
+          "projectile": 882,
+          "value": 5,
+          "scope": null,
+          "conditions": [
+            "System.CompareVar('dispersion_angle', 0, dispersion_default)"
+          ]
+        }
+      ],
+      "projectile_defaults": {
+        "eligible": 0,
+        "bonus": 0
+      },
+      "eligible_when_fully_aimed": true,
+      "scope_bonus": {
+        "0": 5
+      }
+    }
+  }
+}

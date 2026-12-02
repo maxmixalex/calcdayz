@@ -1,0 +1,41 @@
+CalcDayZ 1.0.0 — portable verification, 2026-12-02
+Host rebuild: C11, -O2 -g -Werror -Wall -Wextra -Wpedantic.
+Tests use the final frozen game/UI code and CDZA v2 resources.
+Simulated hours are not physical-device endurance.
+
+build/tests/test_core
+core: source survival/devices, 300-round stacks, 8 equipment slots, five pellets, finite flight/cover/dodge, flying-save continuation, timed crafting/knives, farming, interactions, unlocks and modes PASS
+build/tests/test_acceptance
+catalog: 199 source items, 12 crafting recipes
+weapons: all 37 reload/fire/eject paths; attachment replacement, compatibility and slot isolation
+world: 128 seeds have reachable water and island exits
+save: 29572 bytes; round trip, truncation, corruption and short writes checked
+endurance: 144000 deterministic simulated ticks (2 hours), 50 death/restart cycles, 9 scenarios
+continuous world: 144000 ticks without restart, day 8, 40 save checkpoints, 96 entity slots
+acceptance: PASS; game state 29564 bytes
+build/tests/test_render
+warm world 320x240: 72 asset reads
+Breach 320x240: 61 visible player pixels
+render 320x240: 58482 spans, 57742 fills, all screens and clipping passed
+warm world 384x216: 123 asset reads
+Breach 384x216: 61 visible player pixels
+render 384x216: 63128 spans, 57612 fills, all screens and clipping passed
+warm world 320x528: 133 asset reads
+Breach 320x528: 61 visible player pixels
+render 320x528: 121455 spans, 64449 fills, all screens and clipping passed
+UI interaction, independent asset decode and viewport tests passed
+build/tests/test_ce_storage
+CE storage: 980 crash boundaries, corruption fallback, max 4096 B temporary AppVar PASS
+build/tests/test_stdio_storage
+stdio storage: closed replacement, corrupt-primary fallback, backup-only recovery PASS
+build/tests/test_save_semantics
+save semantics: 21 valid-CRC invalid-record cases preserve active state; pending craft roundtrip PASS
+build/tests/test_scenarios
+scenarios: nine-mode persistence, timed circular zones, 12 exact waves/overflow, source supplies, radiation/insulation, wildlife, delayed hunt, Casual respawn PASS
+build/tests/test_ce_catalog
+CE catalog: all199 definitions/names match, malformed data rejected, archive pointer refresh PASS
+build/tests/test_ce_resources
+CE resources: missing/unarchived/truncated data refused, four poisoned archive relocations reopened/refreshed PASS
+
+Final semantic coverage after active-projectile flag checks:
+save semantics: 23 valid-CRC invalid-record cases preserve active state; pending craft roundtrip PASS
