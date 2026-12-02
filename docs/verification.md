@@ -25,9 +25,13 @@ The continuous-world test replenishes survival resources so it measures long-liv
 
 ## Final native artifacts
 
+The final installation files come from [GitHub Actions run 46884659832](https://github.com/maxmixalex/calcdayz/actions/runs/46884659832), built from source commit `9c556a407bcad22aa2e214dc2668ab8770961d87`. Its host, CE, Nspire, SH and inventory jobs all completed successfully. [native-artifacts.json](native-artifacts.json) preserves the unmodified report from the run's [inventory artifact](https://github.com/maxmixalex/calcdayz/actions/runs/46884659832/artifacts/15609513719).
+
+All native artifact downloads were checked against their GitHub SHA-256 digests, associated source commit and ZIP CRCs before extraction into an isolated directory. Re-running the strict artifact report against those downloaded files reproduces every cloud measurement; only local file-path prefixes differ. The final packages use these files from the same successful run. Nspire's measurements below replace the earlier local-build measurements.
+
 | Target | Native file(s) | Program file bytes | Code/static bytes from ELF | BSS bytes from ELF |
 | --- | --- | ---: | ---: | ---: |
-| TI-Nspire CX | `CalcDayZ.tns` | 111,688 | 107,856 | 33,032 |
+| TI-Nspire CX | `CalcDayZ.tns` | 112,452 | 107,584 | 33,032 |
 | Casio fx-CG | `CalcDayZ.g3a` | 138,640 | 109,952 | 37,312 |
 | TI-84 Plus CE | `CDZ.8xp`, `CDZ.8xp.0.8xv`, `CDZ.8xp.1.8xv` | 72,297 | 127,873 | 36,394 |
 | ClassPad II | `CalcDayZ.bin`, `calcdayz.code` | 83,661 | 83,652 | 32,148 |

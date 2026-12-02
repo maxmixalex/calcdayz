@@ -43,7 +43,7 @@
         {
           "file": "build/ce/CDZ.8xp",
           "bytes": 315,
-          "sha256": "a98d9ca2c040bf58cc64b13fd72849c5ba755818b84fb416258e7d599c59a1f4",
+          "sha256": "a4aafc709463278744c9f402f950fad033236cc13ce1a3ef6f5d433477ee0a4a",
           "transport_checksum": "valid",
           "archived": true
         },
@@ -167,31 +167,31 @@
     },
     "nspire": {
       "machine": 40,
-      "code_and_static_bytes": 107856,
+      "code_and_static_bytes": 107584,
       "bss_bytes": 33032,
       "sections": [
         {
           "name": ".text",
-          "bytes": 90008,
+          "bytes": 90176,
           "address": "0x0",
           "zero_fill": false
         },
         {
           "name": ".got",
           "bytes": 44,
-          "address": "0x15f98",
+          "address": "0x16040",
           "zero_fill": false
         },
         {
           "name": ".data",
-          "bytes": 17804,
-          "address": "0x15fc8",
+          "bytes": 17364,
+          "address": "0x16070",
           "zero_fill": false
         },
         {
           "name": ".bss",
           "bytes": 33032,
-          "address": "0x1a554",
+          "address": "0x1a444",
           "zero_fill": true
         }
       ],
@@ -199,8 +199,8 @@
       "artifacts": [
         {
           "file": "build/nspire/CalcDayZ.tns",
-          "bytes": 111688,
-          "sha256": "1b63717659d4d6dfbf1319932c4776dd3f03cb3aed96a1a9c1d561486c1fe595"
+          "bytes": 112452,
+          "sha256": "3df56322f1d1f973246acb19244bf9dfeda78be5658a8900df39eedbf64342c3"
         }
       ]
     },
@@ -269,7 +269,7 @@
         {
           "file": "build/cg/CalcDayZ.g3a",
           "bytes": 138640,
-          "sha256": "a9bbbc6a1f67eb2e90361a65b2f38b13568bfecc83ab2843d150afa8776d4c10"
+          "sha256": "ee6f9550ec72cab5df5bbae771989583ffbb668b1079b70cba99ceb2477e381d"
         }
       ]
     },
